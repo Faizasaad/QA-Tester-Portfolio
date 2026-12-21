@@ -37,7 +37,7 @@ All planned login test cases passed during this execution.
 ## 5. Test Environment
 
 - Application: https://www.saucedemo.com
-- Browser: Record the browser used during execution.
+- Browser: Version 159.0.8154.112 (Official Build) (64-bit).
 - Execution Date: 21 December 2026
 
 ## 6. Conclusion
