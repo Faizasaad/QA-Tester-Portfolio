@@ -54,3 +54,13 @@ TC_CART_009 — Attempt checkout with an empty cart.
 ## 8. Notes
 
 This issue is recorded against the expected business rule that an order must contain at least one product. Confirm the requirement with the product owner before treating it as a confirmed production defect.
+## 9. Screenshots / Test Evidence
+
+### Empty Cart
+![Empty Cart](../Screenshots/BUG_CART_001_Empty_Cart.png)
+
+### Checkout Overview — $0.00
+![Zero Total](../Screenshots/BUG_CART_001_Zero_Total.png)
+
+### Order Confirmation
+![Order Confirmation](../Screenshots/BUG_CART_001_Order_Confirmation.png)
